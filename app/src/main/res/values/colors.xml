@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#121214</color>
+    <color name="obsidian_surface">#1A1A1E</color>
+    <color name="forge_orange">#F38020</color>
+    <color name="forge_amber">#FAAD3F</color>
+</resources>
