@@ -1,36 +1,56 @@
 # Obsidian Forge
 
-**Obsidian Forge** is a dark-noir industrial idle mining, smelting, and relic-forging game for Android, built with **Kotlin** and **Jetpack Compose**.
+**Obsidian Forge is a dark-noir industrial idle mining, smelting, and relic-forging game for Android built natively with Kotlin and Jetpack Compose.**
 
-Command a subterranean foundry network from the Central Citadel: unlock extraction sectors, dispatch autonomous ore shuttles, refine alloys in blast furnaces, hire Syndicate managers, research industrial upgrades, and forge 12 collectible relics on the path to Empire Ascension.
+Command a subterranean foundry network from the Central Citadel: unlock extraction sectors on a pannable noir empire map, dispatch autonomous ore shuttles at 30 Hz, smelt rare alloys in blast furnaces, hire Syndicate managers, research industrial upgrades, and forge 12 collectible relics on the road to Empire Ascension.
 
 ---
 
-## Features
+## Why Obsidian Forge?
 
-- **Interactive Noir Empire Map**
-  - Pannable and zoomable canvas centered on the Foundry Citadel with 7 unlockable extraction sectors (`Basalt Shaft I` through `Singularity Well`).
-  - Real-time 30 Hz shuttle logistics simulation with animated flight corridors, floating delivery popups, and up to 3 active shuttles per corridor as shuttle speed scales.
-  - Periodic **passing asteroid / meteor events** (including rare golden variants) that can be tapped on the map for bonus ore and Ember Marks.
-- **Extraction & Logistics Upgrades**
-  - Independently upgrade **Mine Rate**, **Shuttle Speed**, and **Cargo Hold** for every unlocked sector with single or bulk purchases.
-- **Cargo & Market**
-  - Manage 7 raw ores (`Obsidian Ore`, `Ferrite Ore`, `Ember Quartz`, `Pyrite Ore`, `Aether Shard`, `Void Titanium`, `Quantum Dust`) and 6 refined alloys.
-  - Sell manually in fractions or enable per-ore **Auto-Sell** on delivery for passive **Ember Marks**.
-- **Smelter Furnaces**
-  - 3 smelter slots (1 unlocked at start, 2 unlockable) that continuously refine raw ores into `Obsidian Ingot`, `Ferrite Steel`, `Ember Bronze`, `Pyrite Gold`, `Aether Glass`, and `Void Alloy`.
-- **Research Tree (Tech)**
-  - 8 progressive industrial research projects providing empire-wide multipliers to mine rate, shuttle flight speed, cargo capacity, furnace speed, and market value.
-- **Syndicate Managers**
-  - Hire 5 specialists (`Vance Mercer`, `Clara Sterling`, `Orson Kade`, `Elena Voss`, and `The Foundry Baron`) and assign them to sectors for targeted stat boosts and global smelting bonuses.
-- **Relic Forge & Vault**
-  - Forge and ascend **12 unique relics** (from *Ember Compass* to *The Obsidian Heart*) across 4 rarities (`Uncommon`, `Rare`, `Epic`, `Mythic`), each with custom vector artwork, serial numbers, and stackable Mark I–III passive bonuses.
-- **Empire Ascension (Prestige)**
-  - Once your Empire Value reaches 25,000+, ascend to earn **Sovereign Shards** (+25% global multiplier per shard) while keeping your forged relics and hired managers.
-- **Offline Progress & Auto-Save**
-  - Automatically saves state locally as JSON every 8 seconds and on app pause, with offline shuttle delivery calculation for up to 4 hours at 50% efficiency.
-- **Synthesized PCM Audio**
-  - Pure Kotlin real-time `AudioTrack` synthesizer for SFX and ambient drone (starts **muted by default**) with independent Master, SFX, Ambient, and Haptics settings.
+- **Most mobile idle games drown players in ads, timers, and paywalls** — forcing constant internet connections and microtransactions just to progress.
+- **Flat spreadsheet menus lack atmosphere** — many incremental games reduce mining empires to static lists of buttons.
+- **Obsidian Forge puts a living noir foundry in your pocket** — featuring an interactive 30 Hz shuttle-logistics map, synthesized PCM audio, deep alloy and relic progression, and 100% offline play with zero ads.
+
+---
+
+## Key Features
+
+- **Interactive Noir Empire Map** — Pan and zoom across the Foundry Citadel and 7 unlockable extraction sectors (`Basalt Shaft I` through `Singularity Well`) with animated 30 Hz shuttle corridors, delivery popups, and tappable passing asteroid/meteor events.
+- **Extraction, Logistics & Market Economy** — Independently upgrade **Mine Rate**, **Shuttle Speed**, and **Cargo Hold** per sector while managing 7 raw ores and 6 refined alloys with manual fraction selling or per-ore **Auto-Sell**.
+- **Smelter Furnaces & Industrial Research** — Run up to 3 blast furnace slots refining ores into high-value alloys (`Obsidian Ingot` through `Void Alloy`) and unlock 8 empire-wide industrial tech upgrades.
+- **Syndicate Managers & 12 Collectible Relics** — Recruit 5 specialist managers for sector and smelting boosts, and forge/ascend 12 custom-illustrated vector relics (`Uncommon` to `Mythic`) with stackable Mark I–III bonuses.
+- **Empire Ascension (Prestige) & Offline Progress** — Ascend at 25,000+ Empire Value to earn permanent **Sovereign Shards** (+25% global multiplier each) while keeping forged relics and managers, backed by 8-second auto-saves and up to 4 hours of offline shuttle calculation.
+- **Pure Kotlin Synthesized PCM Audio** — Real-time `AudioTrack` sound effects and ambient industrial drone (muted by default) with independent Master, SFX, Ambient, and Haptics controls.
+
+---
+
+## How It Works
+
+1. **Extract & Dispatch Shuttles** — Unlock mining sectors around the Central Citadel and upgrade mine rates, shuttle speeds, and cargo holds to keep ore flowing.
+2. **Smelt & Trade** — Feed raw ores into blast furnaces to forge refined alloys or toggle Auto-Sell for steady passive Ember Marks.
+3. **Recruit, Research & Forge Relics** — Assign Syndicate managers, complete industrial research projects, and craft 12 unique relics in the Relic Vault for permanent multipliers.
+4. **Ascend Your Empire** — Trigger Empire Ascension to claim Sovereign Shards and accelerate every future run while retaining your relics and Syndicate roster.
+
+---
+
+## Privacy & Security
+
+- **100% Offline Gameplay** — Runs completely on-device with zero internet permissions required and no cloud accounts.
+- **Zero Ads & Zero Telemetry** — No ad SDKs, no analytics trackers, and no microtransactions.
+- **Local JSON Auto-Save** — Game state persists cleanly in local Android `SharedPreferences` every 8 seconds and on app pause.
+- **Respectful Audio Defaults** — Synthesized audio starts muted by default so the app never interrupts your music or podcasts.
+
+---
+
+## How It Compares
+
+| Capability | Typical Mobile Idle Games | Obsidian Forge |
+|---|---|---|
+| **Monetization & Ads** | Ad-gated boosts, loot boxes, energy timers | 100% free, zero ads, zero microtransactions |
+| **Visuals & Simulation** | Static menu lists | Interactive pannable/zoomable 30 Hz Jetpack Compose map |
+| **Offline & Privacy** | Always-online servers & tracking SDKs | 100% offline local JSON saves with zero telemetry |
+| **Audio Engine** | Bloated media bundles or unmuted autoplay | Pure Kotlin synthesized PCM audio, muted by default |
 
 ---
 
@@ -44,8 +64,6 @@ Command a subterranean foundry network from the Central Citadel: unlock extracti
 | **Persistence** | Local `SharedPreferences` JSON serialization (100% offline, no telemetry) |
 | **Android SDK** | `minSdk 26` (Android 8.0), `compileSdk 37`, `targetSdk 37` |
 | **Build System** | Gradle (Kotlin DSL) + Android Gradle Plugin `9.4.1` |
-
----
 
 ## Project Structure
 
@@ -76,15 +94,11 @@ ObsidianForge/
             └── ForgeMechanicsTest.kt          # Unit tests for economy, scaling, and catalogs
 ```
 
----
-
 ## Prerequisites
 
 - **JDK 11+** (or Android Studio's bundled JBR)
 - **Android SDK** with Platform 37 installed (`local.properties` pointing to `sdk.dir`)
 - **ADB** (optional, for installing directly to a connected Android device)
-
----
 
 ## Building & Running
 
@@ -117,8 +131,6 @@ The included `.build.ps1` script runs unit tests, builds the APK (defaulting to 
 ```
 
 Built APKs are output to `app/build/outputs/apk/release/` or `app/build/outputs/apk/debug/`.
-
----
 
 ## Testing
 
