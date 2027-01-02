@@ -1,12 +1,30 @@
-param(
+﻿param(
     [switch]$Debug,
     [switch]$SkipTests,
     [switch]$NoInstall,
     [switch]$Install,
     [switch]$Launch,
     [switch]$Run,
-    [string]$Device = ""
+    [string]$Device = "",
+    [switch]$Help
 )
+
+if ($Help) {
+    Write-Host @'
+Usage: .\.build.ps1 [options]
+  Build/deploy script for ObsidianForge
+
+  -Debug                           Build Debug instead of Release
+  -SkipTests                       Skip unit tests
+  -NoInstall                       Build only; skip install
+  -Install                         Install after building
+  -Launch                          Launch after install
+  -Run                             Install/launch after build
+  -Device <string>                 Target ADB device serial
+  -Help                            Show this help
+'@
+    return
+}
 
 Clear-Host
 $ErrorActionPreference = "Stop"
